@@ -1,0 +1,14 @@
+# Keep local exports and source records private
+*.csv
+*.xls*
+*.ods
+*.log
+.env*
+reports/
+private/
+example-reports/
+node_modules/
+__pycache__/
+.DS_Store
+*.zip
+*.pdf
