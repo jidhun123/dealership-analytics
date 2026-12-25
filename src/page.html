@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Dealership Analytics</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <div class="brand">
+      <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true">
+        <rect width="40" height="40" rx="12" fill="#acedd4"/>
+        <path d="M7 29L17 10h6L12 29zm10 0 10-19h6L22 29z" fill="#123f37"/>
+        <path d="M27 29h6v-9z" fill="#287260"/>
+      </svg>
+      Dealership Analytics
+    </div>
+    <div class="actions">
+      <button id="importBtn">Import CSV</button>
+      <button id="exportBtn" class="primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="mast">
+    <div><div class="eyebrow"><i></i><span id="source">Sample data</span><span class="divider">/</span>Month to date</div>
+      <h1 id="heading">Overview</h1>
+    </div>
+    <div class="filters">
+      <label>Branch<select id="branch"></select></label>
+      <label>Through<input type="date" id="date"></label>
+    </div>
+  </div>
+  <nav id="tabs" aria-label="Report section">
+    <button data-tab="overview" aria-pressed="true">Overview</button>
+    <button data-tab="sales">Sales</button>
+    <button data-tab="workshop">Workshop</button>
+    <button data-tab="crm">CRM</button>
+    <button data-tab="parts">Parts</button>
+  </nav>
+  <div id="period" aria-live="polite"></div>
+  <section id="metrics" aria-label="Month to date figures"></section>
+  <div id="charts"></div>
+  <section class="panel details">
+    <div class="panelhead">
+      <div><h2 id="tableTitle"></h2><p id="tableInfo"></p></div>
+      <input type="search" id="search" aria-label="Filter table" placeholder="Filter rows">
+    </div>
+    <div id="table" class="scroll" tabindex="0"></div>
+    <div id="paging"></div>
+  </section>
+  <footer>
+    <span>Local processing · INR · Calendar days</span>
+    <button id="definitions">How figures are calculated</button>
+  </footer>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="panelhead"><h2 id="modalTitle"></h2><button aria-label="Close dialog" id="close">×</button></div>
+  <div id="content"></div>
+</dialog>
+<noscript>Enable JavaScript in your browser to use this offline dashboard.</noscript>
+<script>/* CODE */</script>
+</body>
+</html>
