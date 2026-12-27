@@ -50,6 +50,8 @@ node build.mjs
 node --test
 ```
 
+The tests cover business-rule calculations, CSV validation, the offline dashboard, and command-line exports, re-imports, malformed input and overwrite protection. GitHub Actions runs the test suite on Node.js 20 and 24 and verifies that the committed standalone dashboard matches a fresh build.
+
 The browser and command line share [one calculation engine](src/engine.mjs). The build embeds that engine, the sample generator, markup and styles in a portable HTML file. Rebuild after edits. Read [the contribution guide](CONTRIBUTING.md) before opening a pull request.
 
 ## Limitations
